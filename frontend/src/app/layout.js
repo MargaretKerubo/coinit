@@ -6,7 +6,7 @@ import Header from '../components/Header';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: 'GitGain – Lightning-Powered Contribution Rewards',
+  title: 'CoinIt – Lightning-Powered Contribution Rewards',
   description: 'Complete GitHub challenges and earn instant Bitcoin Lightning payouts.',
 };
 
@@ -19,7 +19,7 @@ export default function RootLayout({ children }) {
           <main style={{ flex: 1 }}>{children}</main>
           <footer className="footer">
             <div className="container">
-              ⚡ GitGain &nbsp;·&nbsp; Lightning-Powered Open-Source Rewards &nbsp;·&nbsp;
+              ⚡ CoinIt &nbsp;·&nbsp; Lightning-Powered Open-Source Rewards &nbsp;·&nbsp;
               <span style={{ color: 'var(--accent-orange)' }}>Built with Bitcoin</span>
             </div>
           </footer>
